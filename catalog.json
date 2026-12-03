@@ -1,0 +1,1536 @@
+{
+  "schema_version": "1.0.0",
+  "repo_slug": "book-skills-neuro-cognition",
+  "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+  "github_owner": "h3ro-dev",
+  "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition",
+  "title": "Neuroscience, Cognition & Social Brain Agent Skills",
+  "subtitle": "Sixteen operational Agent Skills turning 39 foundational neuroscience, cognitive-science, and social-brain books into repeatable SMB, leadership, product, and AI-UX protocols.",
+  "license": "MIT",
+  "cluster": "neuroscience-cognition-social",
+  "skill_count": 16,
+  "books_covered_count": 39,
+  "book_coverage": [
+    {
+      "book_id": "23398722",
+      "title": "Anxious: Using the Brain to Understand and Treat Fear and Anxiety",
+      "author": "Joseph E. LeDoux",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-threat-circuit-breaker",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Survival Defense Circuits (Low Road) vs. Conscious Fear (High Road)",
+        "Dual-Pathway Latency Asymmetry (Stick vs. Snake)",
+        "Graduated Non-Clinical Exposure & Prediction-Error Updating"
+      ]
+    },
+    {
+      "book_id": "17237217",
+      "title": "Social: Why Our Brains Are Wired to Connect",
+      "author": "Matthew D. Lieberman",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-social-cohesion-fairness",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Social Pain & Exclusion Sensitivity (Cyberball / dACC-Insula Nuance)",
+        "Default Mode Network as Social-Mentalizing Engine",
+        "Non-Monetary Social Rewards Outperforming Isolated Cash"
+      ]
+    },
+    {
+      "book_id": "15658",
+      "title": "Strangers to Ourselves: Discovering the Adaptive Unconscious",
+      "author": "Timothy D. Wilson",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-confabulation-audit",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Adaptive Unconscious vs. Introspection Illusion",
+        "Behavioral Observation Over Self-Report Surveys",
+        "Story-Editing & 'Do Good, Be Good' Behavior-First Change"
+      ]
+    },
+    {
+      "book_id": "25784102",
+      "title": "The Mind Club",
+      "author": "Daniel M. Wegner",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-mind-perception-ux",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Two-Dimensional Mind Perception Matrix (Agency vs. Experience)",
+        "Moral Typecasting (Moral Agents vs. Moral Patients)",
+        "Corporate Anthropomorphism & Uncanny-Experience Bot Traps"
+      ]
+    },
+    {
+      "book_id": "31170723",
+      "title": "Behave: The Biology of Humans at Our Best and Worst",
+      "author": "Robert M. Sapolsky",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-multi-timescale-behavior",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Six-Timescale Causal Stack (1-Second Neural to Evolutionary/Cultural)",
+        "Prefrontal-Cortex Fatigue & Status-Economy Hormonal Context",
+        "Us/Them Automatic Categorization & Recategorization Levers"
+      ]
+    },
+    {
+      "book_id": "2251306",
+      "title": "Brain Rules: 12 Principles for Surviving and Thriving at Work, Home, and School (Book & DVD)",
+      "author": "John Medina",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-cognitive-load-meetings",
+        "neuro-gut-vagal-operator-energy"
+      ],
+      "subsections_extracted": [
+        "10-Minute Presentation Attention Reset Rule",
+        "Vision-Trumps-Text & Sensory Integration",
+        "Anti-Multitasking Error/Latency Penalty, Spaced Recall, Sleep & Aerobic Movement"
+      ]
+    },
+    {
+      "book_id": "2246394",
+      "title": "The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science",
+      "author": "Norman Doidge",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-plasticity-skill-rewiring",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Competitive Adult Plasticity ('Use It or Lose It')",
+        "Constraint-Induced Workflow Training (Disabling Legacy Crutches)",
+        "Focused Attention as Mandatory Gatekeeper of Adult Rewiring"
+      ]
+    },
+    {
+      "book_id": "11976774",
+      "title": "Who's in Charge? Free Will and the Science of the Brain",
+      "author": "Michael S. Gazzaniga",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-confabulation-audit",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Left-Hemisphere Interpreter Module (High-Confidence Post-Hoc Confabulation)",
+        "Modular Brain Architecture",
+        "Emergent Social Layer of Accountability"
+      ]
+    },
+    {
+      "book_id": "103867",
+      "title": "Descartes' Error: Emotion, Reason and the Human Brain",
+      "author": "António Damásio",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-somatic-decision-calibration",
+        "neuro-emotion-granularity-budget"
+      ],
+      "subsections_extracted": [
+        "Somatic Marker Hypothesis (Body-Loop & As-If Body-Loop)",
+        "Iowa Gambling Task Anticipatory Risk Signals (Lure vs. Steady Decks)",
+        "Breaking Pure-Logic Analysis Paralysis"
+      ]
+    },
+    {
+      "book_id": "23719305",
+      "title": "How Emotions Are Made: The Secret Life of the Brain",
+      "author": "Lisa Feldman Barrett",
+      "shelf": "read",
+      "tier": "tier-1-playbook",
+      "mapped_skills": [
+        "neuro-emotion-granularity-budget",
+        "neuro-cognition-os"
+      ],
+      "subsections_extracted": [
+        "Body Budget (Allostasis) & Affective Realism Audit",
+        "Emotional Granularity Action-Mapped Labeling",
+        "Critique of Universal Facial-Expression Fingerprints"
+      ]
+    },
+    {
+      "book_id": "26530322",
+      "title": "Are We Smart Enough to Know How Smart Animals Are?",
+      "author": "Frans de Waal",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-mind-perception-ux"
+      ],
+      "subsections_extracted": [
+        "Umwelt Principle (Native Sensory-Action Environment Evaluation)",
+        "Non-Anthropocentric AI & Specialist Benchmark Design"
+      ]
+    },
+    {
+      "book_id": "34368345",
+      "title": "Brain Myths Exploded: Lessons from Neuroscience",
+      "author": "Indre Viskontas",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-cognitive-load-meetings",
+        "neuro-personality-role-fit"
+      ],
+      "subsections_extracted": [
+        "Debunking Learning Styles (VARK), Left/Right-Brain, and 10%-of-Brain Myths",
+        "Brain-Training Transfer Limits & Multitasking Myth",
+        "Empirical Rigor Filter for HR/L&D Vendors"
+      ]
+    },
+    {
+      "book_id": "23013953",
+      "title": "Gut: The Inside Story of Our Body's Most Underrated Organ",
+      "author": "Giulia Enders",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-gut-vagal-operator-energy",
+        "neuro-somatic-decision-calibration",
+        "neuro-emotion-granularity-budget"
+      ],
+      "subsections_extracted": [
+        "Enteric Nervous System (~100M+ Neurons) & ~80-90% Upward Vagal Traffic",
+        "Sympathetic Stress-Digestion Perfusion Clamp",
+        "Migrating Motor Complex ('Housekeeper Wave') Meal Spacing"
+      ]
+    },
+    {
+      "book_id": "9827912",
+      "title": "Incognito: The Secret Lives of the Brain",
+      "author": "David Eagleman",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-confabulation-audit",
+        "neuro-attention-workspace-ux"
+      ],
+      "subsections_extracted": [
+        "Subconscious Processing & 'Team of Rivals' Neural Competition",
+        "Ulysses Contracts (Environmental Pre-Commitment)",
+        "~80ms Temporal Binding Window & Action-Feedback Agency"
+      ]
+    },
+    {
+      "book_id": "29889529",
+      "title": "Neuroplasticity (The MIT Press Essential Knowledge series)",
+      "author": "Moheb Costandi",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-plasticity-skill-rewiring"
+      ],
+      "subsections_extracted": [
+        "Spike-Timing-Dependent Plasticity (STDP) & LTP vs. LTD Timing",
+        "Adult Experience-Dependent Cortical Reorganization",
+        "Bounded Adult Neurogenesis Scope Discipline"
+      ]
+    },
+    {
+      "book_id": "31555",
+      "title": "Phantoms in the Brain: Probing the Mysteries of the Human Mind",
+      "author": "V.S. Ramachandran",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-feedback-loop-diagnostics"
+      ],
+      "subsections_extracted": [
+        "Mirror Box Visual-Feedback Rewiring (Breaking Learned Paralysis)",
+        "Anosognosia (Denial of Deficit) Diagnostic",
+        "Capgras Emotional-Visual Warmth Dissociation"
+      ]
+    },
+    {
+      "book_id": "7766914",
+      "title": "Self Comes to Mind: Constructing the Conscious Brain",
+      "author": "António Damásio",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-somatic-decision-calibration"
+      ],
+      "subsections_extracted": [
+        "Three Layers of Self (Protoself -> Core Self -> Autobiographical Self)",
+        "Biological Homeostasis as Model for Early-Warning Feedback Sensors"
+      ]
+    },
+    {
+      "book_id": "4487598",
+      "title": "The Bonobo and the Atheist: In Search of Humanism Among the Primates",
+      "author": "Frans de Waal",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-social-cohesion-fairness"
+      ],
+      "subsections_extracted": [
+        "Primate Inequity Aversion (Capuchin Grape-vs-Cucumber Fairness Test)",
+        "Post-Conflict Reconciliation & Consolation Rituals",
+        "Bottom-Up Cooperative Trust Norms"
+      ]
+    },
+    {
+      "book_id": "25776132",
+      "title": "The Brain: The Story of You",
+      "author": "David Eagleman",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-self-model-perspective",
+        "neuro-plasticity-skill-rewiring",
+        "neuro-threat-circuit-breaker"
+      ],
+      "subsections_extracted": [
+        "Top-Down Predictive Internal Models Updated by Sensory Prediction Error",
+        "Livewiring & Feedback-Driven Adaptability",
+        "Acute-Threat Memory-Density & Time-Perception Distortion"
+      ]
+    },
+    {
+      "book_id": "5895503",
+      "title": "The Ego Tunnel: The Science of the Mind and the Myth of the Self",
+      "author": "Thomas Metzinger",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-self-model-perspective"
+      ],
+      "subsections_extracted": [
+        "Phenomenal Self-Model (PSM) & Transparency vs. Opacity ('Name the Glass')",
+        "Naive-Realism Frame Audit & Epistemic Humility"
+      ]
+    },
+    {
+      "book_id": "63697",
+      "title": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+      "author": "Oliver Sacks",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-feedback-loop-diagnostics"
+      ],
+      "subsections_extracted": [
+        "Whole-System Phenomenological Case Observation Before Prescribing Fixes",
+        "Vocal Prosody & Fluency-vs-Substance Audit ('The President's Speech')"
+      ]
+    },
+    {
+      "book_id": "20656090",
+      "title": "Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts",
+      "author": "Stanislas Dehaene",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-attention-workspace-ux"
+      ],
+      "subsections_extracted": [
+        "Global Neuronal Workspace Theory (~300ms Nonlinear Conscious Ignition)",
+        "Serial Conscious Bottleneck & Attentional Blink Guardrails"
+      ]
+    },
+    {
+      "book_id": "17349805",
+      "title": "Consciousness and the Social Brain",
+      "author": "Michael S.A. Graziano",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-attention-workspace-ux",
+        "neuro-mind-perception-ux"
+      ],
+      "subsections_extracted": [
+        "Attention Schema Theory (Simplified Control Model of Attention)",
+        "Stakeholder Attention Schema Mapping & Legible AI Focus Cues"
+      ]
+    },
+    {
+      "book_id": "8031168",
+      "title": "Delusions of Gender: How Our Minds, Society, and Neurosexism Create Difference",
+      "author": "Cordelia Fine",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-personality-role-fit"
+      ],
+      "subsections_extracted": [
+        "Mosaic Brain Evidence & Neurosexism Critique",
+        "Stereotype-Threat & Essentialist Priming Sanitization in Hiring"
+      ]
+    },
+    {
+      "book_id": "18050103",
+      "title": "The Self Illusion: How the Social Brain Creates Identity",
+      "author": "Bruce M. Hood",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-confabulation-audit",
+        "neuro-self-model-perspective"
+      ],
+      "subsections_extracted": [
+        "Choice Blindness & Post-Hoc Preference Fabrication",
+        "Audience-Shaped Socially Constructed Identity"
+      ]
+    },
+    {
+      "book_id": "8574712",
+      "title": "The Tell-Tale Brain: A Neuroscientist's Quest for What Makes Us Human",
+      "author": "V.S. Ramachandran",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-aesthetics-provenance-value"
+      ],
+      "subsections_extracted": [
+        "Perceptual Laws of Aesthetics (Peak Shift, Isolation, Grouping, Contrast, Symmetry)",
+        "Cross-Modal Metaphor Congruence (Bouba/Kiki Alignment)"
+      ]
+    },
+    {
+      "book_id": "40046527",
+      "title": "Why You Are Who You Are: Investigations Into Human Personality",
+      "author": "Mark R. Leary",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-personality-role-fit"
+      ],
+      "subsections_extracted": [
+        "Empirical Big Five (OCEAN) Trait-by-Situation Role Fit",
+        "Sociometer Theory of Self-Esteem",
+        "Hypo-Egoic Feedback & Coaching Functioning"
+      ]
+    },
+    {
+      "book_id": "22811858",
+      "title": "Being Human: Life Lessons from the Frontiers of Science",
+      "author": "Robert M. Sapolsky",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-multi-timescale-behavior",
+        "neuro-threat-circuit-breaker",
+        "neuro-gut-vagal-operator-energy"
+      ],
+      "subsections_extracted": [
+        "Four Chronic Psychosocial Stress Buffers (Control, Predictability, Outlets, Social Support)",
+        "Dopamine Anticipation & Uncertainty Dynamics",
+        "Autonomic Stress Suppression of Maintenance Systems"
+      ]
+    },
+    {
+      "book_id": "11346470",
+      "title": "Connectome: How the Brain's Wiring Makes Us Who We Are",
+      "author": "Sebastian Seung",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-plasticity-skill-rewiring"
+      ],
+      "subsections_extracted": [
+        "Connectome Four R's (Reweighting, Reconnection, Rewiring, Regeneration)",
+        "Dynamic Network-Graph Diagnosis Over Static Org Charts"
+      ]
+    },
+    {
+      "book_id": "23626805",
+      "title": "Your Best Brain: The Science of Brain Improvement",
+      "author": "John Medina",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-cognitive-load-meetings",
+        "neuro-gut-vagal-operator-energy"
+      ],
+      "subsections_extracted": [
+        "Evidence-Based vs. Myth Cognitive Enhancement",
+        "Sleep Consolidation, Aerobic Movement & Stress-Protection Hygiene"
+      ]
+    },
+    {
+      "book_id": "8163148",
+      "title": "How Pleasure Works: The New Science of Why We Like What We Like",
+      "author": "Paul Bloom",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-aesthetics-provenance-value"
+      ],
+      "subsections_extracted": [
+        "Psychological Essentialism in Willingness to Pay",
+        "Authentic Origin Story & Verifiable Craft Provenance Framing"
+      ]
+    },
+    {
+      "book_id": "18378029",
+      "title": "Touching a Nerve: Our Brains, Our Selves",
+      "author": "Patricia S. Churchland",
+      "shelf": "read",
+      "tier": "tier-2-mental-model",
+      "mapped_skills": [
+        "neuro-multi-timescale-behavior",
+        "neuro-social-cohesion-fairness"
+      ],
+      "subsections_extracted": [
+        "Pragmatic Future-Directed Accountability Over Sterile Blame",
+        "Attachment & Trust Substrate of Cooperative Norms"
+      ]
+    },
+    {
+      "book_id": "254497",
+      "title": "Consciousness: A Very Short Introduction",
+      "author": "Susan Blackmore",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-attention-workspace-ux",
+        "neuro-mind-perception-ux",
+        "neuro-self-model-perspective"
+      ],
+      "subsections_extracted": [
+        "Change Blindness & Grand Illusion Visual Audit",
+        "Easy vs. Hard Problems Literacy Guarding Against AI Sentience Hype"
+      ]
+    },
+    {
+      "book_id": "18774002",
+      "title": "The Tale of the Dueling Neurosurgeons: The History of the Human Brain as Revealed by True Stories of Trauma, Madness, and Recovery",
+      "author": "Sam Kean",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-feedback-loop-diagnostics"
+      ],
+      "subsections_extracted": [
+        "Modular Lesion-Sleuthing Discipline (Broca/Wernicke, Phineas Gage, H.M.)",
+        "Isolating Specific Broken Functional Modules vs. Blanket System Blame"
+      ]
+    },
+    {
+      "book_id": "29434577",
+      "title": "The Great Illusion: The Myth of Free Will, Consciousness, and the Self",
+      "author": "Paul Singh",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-multi-timescale-behavior",
+        "neuro-self-model-perspective"
+      ],
+      "subsections_extracted": [
+        "Tracing Causal Antecedents Before Blaming Character",
+        "Non-Reactive Ego Deconstruction in Postmortems & Strategy Pivots"
+      ]
+    },
+    {
+      "book_id": "23398718",
+      "title": "The Man Who Wasn't There: Investigations into the Strange New Science of the Self",
+      "author": "Anil Ananthaswamy",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-self-model-perspective",
+        "neuro-feedback-loop-diagnostics"
+      ],
+      "subsections_extracted": [
+        "Modular Assembly of Bodily vs. Narrative Selfhood",
+        "Decoupled Subsystem Failure Isolation"
+      ]
+    },
+    {
+      "book_id": "64666",
+      "title": "An Anthropologist on Mars",
+      "author": "Oliver Sacks",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-personality-role-fit",
+        "neuro-feedback-loop-diagnostics"
+      ],
+      "subsections_extracted": [
+        "Adaptive Neurodivergence & Compensatory Superpowers (Visual-Systems Thinking)",
+        "Workflow Environment Accommodation Over Uniform Conformity"
+      ]
+    },
+    {
+      "book_id": "22291128",
+      "title": "Tales from Both Sides of the Brain: A Life in Neuroscience",
+      "author": "Michael S. Gazzaniga",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-confabulation-audit"
+      ],
+      "subsections_extracted": [
+        "Split-Brain Corpus Callosum Modular Evidence",
+        "Historical & Experimental Verification of the Left-Hemisphere Interpreter"
+      ]
+    },
+    {
+      "book_id": "29100194",
+      "title": "Against Empathy: The Case for Rational Compassion",
+      "author": "Paul Bloom",
+      "shelf": "read",
+      "tier": "tier-3-synthesis-lens",
+      "mapped_skills": [
+        "neuro-social-cohesion-fairness"
+      ],
+      "subsections_extracted": [
+        "Narrow Spotlight-Bias Guard in Scope-Sensitive Resource Allocation (Strictly Scoped Nuance — Not Standalone Empathy Rejection)"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "slug": "neuro-cognition-os",
+      "title": "Neuroscience & Social-Cognition Operating System (Diagnostic Router)",
+      "category": "Diagnostic Routing & Behavioral Architecture",
+      "realm": "00010, 00011, 00014, 00054, 00055, 00058",
+      "source_author": "Robert M. Sapolsky, Matthew D. Lieberman, Daniel M. Wegner, Michael S. Gazzaniga, António Damásio, Joseph E. LeDoux, Lisa Feldman Barrett, Norman Doidge, John Medina, Timothy D. Wilson",
+      "source_work": "39-Book Neuroscience, Cognition & Social Brain Library (Diagnostic Router)",
+      "source_books": [
+        {
+          "book_id": "31170723",
+          "title": "Behave: The Biology of Humans at Our Best and Worst",
+          "author": "Robert M. Sapolsky"
+        },
+        {
+          "book_id": "17237217",
+          "title": "Social: Why Our Brains Are Wired to Connect",
+          "author": "Matthew D. Lieberman"
+        },
+        {
+          "book_id": "25784102",
+          "title": "The Mind Club",
+          "author": "Daniel M. Wegner"
+        },
+        {
+          "book_id": "11976774",
+          "title": "Who's in Charge? Free Will and the Science of the Brain",
+          "author": "Michael S. Gazzaniga"
+        },
+        {
+          "book_id": "15658",
+          "title": "Strangers to Ourselves: Discovering the Adaptive Unconscious",
+          "author": "Timothy D. Wilson"
+        },
+        {
+          "book_id": "103867",
+          "title": "Descartes' Error: Emotion, Reason and the Human Brain",
+          "author": "António Damásio"
+        },
+        {
+          "book_id": "23398722",
+          "title": "Anxious: Using the Brain to Understand and Treat Fear and Anxiety",
+          "author": "Joseph E. LeDoux"
+        },
+        {
+          "book_id": "23719305",
+          "title": "How Emotions Are Made: The Secret Life of the Brain",
+          "author": "Lisa Feldman Barrett"
+        },
+        {
+          "book_id": "2246394",
+          "title": "The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science",
+          "author": "Norman Doidge"
+        },
+        {
+          "book_id": "2251306",
+          "title": "Brain Rules: 12 Principles for Surviving and Thriving at Work, Home, and School (Book & DVD)",
+          "author": "John Medina"
+        }
+      ],
+      "tagline": "Triage any people, decision, change-adoption, or AI-UX friction to the exact 1-3 specialist neuroscience protocols.",
+      "what_it_is": "Front-door diagnostic router that maps recurring team, leadership, product, or AI-interaction friction across four biological layers (Somatic/Threat, Perception/Attention, Plasticity/Fit, Social/AI-UX) and chains the exact 1-3 specialist neuro-* skills with clean handoff inputs.",
+      "when_to_use": "Use first whenever you face a messy human-behavior, team-silo, decision-paralysis, meeting-overload, hiring, or AI-trust problem and want to diagnose which biological mechanism is firing before prescribing a fix.",
+      "smb_problems_solved": [
+        "Stopping leaders from throwing generic slogans or software at biological attention, stress, or fairness bottlenecks",
+        "Chaining crisis stabilization, root-cause confabulation audits, and structural workflow rewiring into one clean sequence",
+        "Routing AI product, UX, hiring, and executive-energy problems directly to empirically grounded protocols",
+        "Enforcing non-clinical, intellectually honest operational boundaries across brain-science workflows"
+      ],
+      "deliverables": [
+        "Four-Layer Biological Failure Classification",
+        "1-to-3 Specialist Skill Chain with Mermaid handoff flow",
+        "Immediate 24-hour observable check and anti-pattern guard"
+      ],
+      "triggers": [
+        "apply neuroscience to this business problem",
+        "which neuro skill should I run",
+        "diagnose team behavior or cognitive bottleneck",
+        "neuro-cognition operating system triage",
+        "brain science problem solving router"
+      ],
+      "repo_path": "skills/neuro-cognition-os/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-multi-timescale-behavior",
+      "title": "Multi-Timescale Behavior & Silo Root-Cause Stack",
+      "category": "Organizational Diagnostics & Conflict Resolution",
+      "realm": "none",
+      "source_author": "Robert M. Sapolsky, Patricia S. Churchland, Paul Singh",
+      "source_work": "Behave, Being Human, Touching a Nerve & The Great Illusion",
+      "source_books": [
+        {
+          "book_id": "31170723",
+          "title": "Behave: The Biology of Humans at Our Best and Worst",
+          "author": "Robert M. Sapolsky"
+        },
+        {
+          "book_id": "22811858",
+          "title": "Being Human: Life Lessons from the Frontiers of Science",
+          "author": "Robert M. Sapolsky"
+        },
+        {
+          "book_id": "18378029",
+          "title": "Touching a Nerve: Our Brains, Our Selves",
+          "author": "Patricia S. Churchland"
+        },
+        {
+          "book_id": "29434577",
+          "title": "The Great Illusion: The Myth of Free Will, Consciousness, and the Self",
+          "author": "Paul Singh"
+        }
+      ],
+      "tagline": "Diagnose recurring conflict and Us/Them silos across six timescales from 1-second triggers to org culture while keeping postmortems strictly scientific.",
+      "what_it_is": "An operational root-cause stack tracing workplace friction across 6 biological/organizational horizons (1-second cue, acute arousal/status, hours-to-days prefrontal fatigue, habit conditioning, real status economy, and automatic Us/Them wiring), paired with Sapolsky's 4 chronic stress buffers, structural silo recategorization, and Churchland's forward-facing accountability.",
+      "when_to_use": "Use when recurring blowups or quality drops get blamed on character/attitude, when Sales and Engineering fall into tribal Us/Them silos, or when prolonged sprint stress degrades executive judgment.",
+      "smb_problems_solved": [
+        "Dissolving Sales-vs-Engineering or HQ-vs-Field tribalism through shared superordinate metrics and individuation",
+        "Stopping prefrontal-fatigue errors caused by unpredictable schedules and late-day high-stakes calls",
+        "Installing Sapolsky's 4 stress buffers (Control, Predictability, Outlets, Social Support) during crunch periods",
+        "Replacing blame-heavy postmortems with pragmatic, forward-looking accountability standards"
+      ],
+      "deliverables": [
+        "Observable behavior baseline stripped of character adjectives",
+        "Completed 6-Timescale Causal Stack audit table",
+        "1-to-5 Scorecard for Control, Predictability, Outlets, and Social Support",
+        "Silo recategorization plan and 7-day pragmatic accountability agreement"
+      ],
+      "triggers": [
+        "diagnose behavior across timescales",
+        "dissolve us vs them silos",
+        "sales and engineering tribalism",
+        "audit team chronic stress buffers",
+        "stop character-blame postmortems"
+      ],
+      "repo_path": "skills/neuro-multi-timescale-behavior/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-multi-timescale-behavior/templates/multi-timescale-diagnosis-canvas.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-social-cohesion-fairness",
+      "title": "Social Pain, Status-Threat & Team Fairness Architecture",
+      "category": "Team Culture, Retention & Incentives",
+      "realm": "00058",
+      "source_author": "Matthew D. Lieberman, Frans de Waal, Patricia S. Churchland, Paul Bloom",
+      "source_work": "Social, The Bonobo and the Atheist, Touching a Nerve & Against Empathy (spotlight-bias nuance only)",
+      "source_books": [
+        {
+          "book_id": "17237217",
+          "title": "Social: Why Our Brains Are Wired to Connect",
+          "author": "Matthew D. Lieberman"
+        },
+        {
+          "book_id": "4487598",
+          "title": "The Bonobo and the Atheist: In Search of Humanism Among the Primates",
+          "author": "Frans de Waal"
+        },
+        {
+          "book_id": "18378029",
+          "title": "Touching a Nerve: Our Brains, Our Selves",
+          "author": "Patricia S. Churchland"
+        },
+        {
+          "book_id": "29100194",
+          "title": "Against Empathy: The Case for Rational Compassion",
+          "author": "Paul Bloom"
+        }
+      ],
+      "tagline": "Eliminate silent Cyberball exclusion and Grape-vs-Cucumber inequity triggers that cause top talent and loyal customers to defect.",
+      "what_it_is": "A culture, compensation, and community audit combining Lieberman's social-pain/social-reward architecture (dACC/insula exclusion sensitivity, DMN silence-rumination, intrinsic recognition), de Waal's capuchin inequity-aversion test and 24-hour reconciliation rituals, Churchland's trust substrate, and a scope-sensitive spotlight-bias fairness guard.",
+      "when_to_use": "Use when strong staff quietly disengage despite market pay, before shipping comp bands, equity splits, or new-customer promo discounts, when hybrid/remote teams feel excluded, or after heated team friction needs repair.",
+      "smb_problems_solved": [
+        "Catching pay, workload ('hero tax'), and loyal-vs-new pricing inequities before silent defection strikes",
+        "Closing accidental remote/hybrid 'Cyberball' exclusion loops and ambiguous executive silence",
+        "Upgrading hollow praise or isolated cash bonuses into high-signal intrinsic craft recognition",
+        "Preventing spotlight favoritism toward the loudest voice during promotions, budgets, and support triage"
+      ],
+      "deliverables": [
+        "Grape-vs-Cucumber Inequity Register across comp, workload, and customer pricing",
+        "Silent 'Cyberball' social-pain leak audit and repair schedule",
+        "Intrinsic social-reward & spotlight-bias fairness calibration",
+        "24-hour post-conflict reconciliation ritual script"
+      ],
+      "triggers": [
+        "audit compensation and pricing fairness",
+        "grape vs cucumber inequity check",
+        "fix quiet disengagement or remote exclusion",
+        "social pain and intrinsic recognition design",
+        "post-conflict team reconciliation ritual"
+      ],
+      "repo_path": "skills/neuro-social-cohesion-fairness/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-social-cohesion-fairness/templates/fairness-and-social-reward-audit.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-mind-perception-ux",
+      "title": "Agency vs. Experience Mind-Perception & Human-AI Trust Map",
+      "category": "AI Product Design, UX & Brand Crisis Strategy",
+      "realm": "00011, 00058",
+      "source_author": "Daniel M. Wegner, Kurt Gray, Michael S.A. Graziano, Frans de Waal, Susan Blackmore",
+      "source_work": "The Mind Club, Consciousness and the Social Brain, Are We Smart Enough to Know How Smart Animals Are? & Consciousness: A Very Short Introduction",
+      "source_books": [
+        {
+          "book_id": "25784102",
+          "title": "The Mind Club",
+          "author": "Daniel M. Wegner"
+        },
+        {
+          "book_id": "17349805",
+          "title": "Consciousness and the Social Brain",
+          "author": "Michael S.A. Graziano"
+        },
+        {
+          "book_id": "26530322",
+          "title": "Are We Smart Enough to Know How Smart Animals Are?",
+          "author": "Frans de Waal"
+        },
+        {
+          "book_id": "254497",
+          "title": "Consciousness: A Very Short Introduction",
+          "author": "Susan Blackmore"
+        }
+      ],
+      "tagline": "Calibrate Agency vs. Experience in AI agents, bots, and crisis PR to eliminate uncanny-valley creepiness, moral backlash, and rigged evals.",
+      "what_it_is": "An AI interaction, brand-crisis, and evaluation blueprint mapping entities on Wegner & Gray's Agency vs. Experience matrix, scrubbing simulated bot feelings and corporate moral-typecasting traps, engineering Graziano's Attention Schema legibility cues, enforcing Blackmore's Easy-vs-Hard honesty, and auditing benchmarks via de Waal's native-Umwelt principle.",
+      "when_to_use": "Use when designing AI agent or support-bot personas, debugging customer rage during outages or price hikes, eliminating creepy simulated bot sympathy, or auditing AI/user evaluations that feel disconnected from real task environments.",
+      "smb_problems_solved": [
+        "Stopping AI support bots from triggering uncanny rage via fake emotional confessions while restoring crisp utility",
+        "Defusing corporate moral-typecasting fury during outages, billing errors, or price increases",
+        "Making autonomous AI agent state, blind spots, and pre-action previews legible so humans trust and verify cleanly",
+        "Replacing anthropocentric AI/role tests with native-Umwelt real-environment evaluations"
+      ],
+      "deliverables": [
+        "Agency vs. Experience Mind Club coordinate map (current vs. target)",
+        "Before/After copy scrub stripping fake bot Experience and corporate deflection",
+        "Attention-Schema legibility UI spec (visible context, blind spots, action preview)",
+        "Native-Umwelt evaluation harness corrections"
+      ],
+      "triggers": [
+        "map agency vs experience for AI agent",
+        "fix creepy or untrusted support bot",
+        "mind club AI persona and crisis PR audit",
+        "umwelt benchmark evaluation for AI agents",
+        "make AI agent focus legible to users"
+      ],
+      "repo_path": "skills/neuro-mind-perception-ux/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-mind-perception-ux/templates/mind-perception-matrix-worksheet.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-confabulation-audit",
+      "title": "Left-Hemisphere Confabulation & Post-Hoc Rationalization Audit",
+      "category": "Decision Hygiene, Discovery & Root-Cause Integrity",
+      "realm": "00010, 00011",
+      "source_author": "Michael S. Gazzaniga, Timothy D. Wilson, David Eagleman, Bruce M. Hood",
+      "source_work": "Who's in Charge?, Tales from Both Sides of the Brain, Strangers to Ourselves, Incognito & The Self Illusion",
+      "source_books": [
+        {
+          "book_id": "11976774",
+          "title": "Who's in Charge? Free Will and the Science of the Brain",
+          "author": "Michael S. Gazzaniga"
+        },
+        {
+          "book_id": "22291128",
+          "title": "Tales from Both Sides of the Brain: A Life in Neuroscience",
+          "author": "Michael S. Gazzaniga"
+        },
+        {
+          "book_id": "15658",
+          "title": "Strangers to Ourselves: Discovering the Adaptive Unconscious",
+          "author": "Timothy D. Wilson"
+        },
+        {
+          "book_id": "9827912",
+          "title": "Incognito: The Secret Lives of the Brain",
+          "author": "David Eagleman"
+        },
+        {
+          "book_id": "18050103",
+          "title": "The Self Illusion: How the Social Brain Creates Identity",
+          "author": "Bruce M. Hood"
+        }
+      ],
+      "tagline": "Separate verified behavioral logs from sincere post-hoc Interpreter stories, fix Choice-Blindness surveys, and bind execution with Ulysses Contracts.",
+      "what_it_is": "A forensic audit protocol splitting observable behavioral logs from Gazzaniga's Left-Hemisphere Interpreter confabulations, replacing flawed introspection/Choice-Blindness interview questions (Wilson/Hood) with revealed-behavior reconstruction, applying 'Do Good, Be Good' story-editing, and locking long-term discipline via Eagleman's Team-of-Rivals Ulysses Contracts.",
+      "when_to_use": "Use when auditing executive memos, churn surveys, win/loss calls, or incident postmortems with suspiciously tidy 'because' stories, designing user research interviews, or fixing recurring willpower breakdowns.",
+      "smb_problems_solved": [
+        "Uncovering real onboarding/workflow churn causes masked behind polite 'price/budget' exit-survey excuses",
+        "Scrubbing retroactive hindsight rationalization out of strategy memos and incident postmortems",
+        "Stopping customers from inventing fictional future promises during discovery interviews",
+        "Enforcing margin, scope, and focus rules automatically through environmental Ulysses Contracts"
+      ],
+      "deliverables": [
+        "Two-column Verified Behavioral Record vs. Interpreter Hypothesis split",
+        "Revealed-behavior interview and survey question rewrites",
+        "48-hour behavior-first story-editing intervention",
+        "Team-of-Rivals Ulysses Contract pre-commitment specification"
+      ],
+      "triggers": [
+        "audit memo or postmortem for confabulation",
+        "catch post-hoc rationalization",
+        "fix unreliable customer survey or win-loss interview",
+        "design a ulysses contract for execution",
+        "left hemisphere interpreter check"
+      ],
+      "repo_path": "skills/neuro-confabulation-audit/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-confabulation-audit/references/confabulation-red-flags-checklist.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-somatic-decision-calibration",
+      "title": "Somatic-Marker Decision Calibration & Homeostatic Alignment",
+      "category": "Executive Decision Making & Risk Calibration",
+      "realm": "00011, 00054",
+      "source_author": "António Damásio, Giulia Enders",
+      "source_work": "Descartes' Error, Self Comes to Mind & Gut",
+      "source_books": [
+        {
+          "book_id": "103867",
+          "title": "Descartes' Error: Emotion, Reason and the Human Brain",
+          "author": "António Damásio"
+        },
+        {
+          "book_id": "7766914",
+          "title": "Self Comes to Mind: Constructing the Conscious Brain",
+          "author": "António Damásio"
+        },
+        {
+          "book_id": "23013953",
+          "title": "Gut: The Inside Story of Our Body's Most Underrated Organ",
+          "author": "Giulia Enders"
+        }
+      ],
+      "tagline": "Pair Hover-Pause somatic pattern checks with expected-value math to break spreadsheet paralysis and spot glittering high-risk traps early.",
+      "what_it_is": "An executive decision-calibration framework implementing Damásio's Somatic Marker Hypothesis (Iowa Gambling Deck A/B lure detection + noise-floor/domain-experience validity gates), three-layer self alignment (Protoself, Core Self, Autobiographical Self), interoceptive baseline checks, and biological homeostatic early-warning sensors.",
+      "when_to_use": "Use when trapped in endless pros/cons analysis paralysis over equivalent choices, when a glittering high-upside deal triggers nagging bodily unease, or when designing fast early-warning operational feedback sensors.",
+      "smb_problems_solved": [
+        "Catching toxic high-fee whale clients or partnerships ('Deck A/B' lures) by turning gut unease into targeted 48h diligence",
+        "Breaking weeks of founder analysis paralysis on comparable reversible vendors or hires",
+        "Separating high-validity domain intuition from unrelated fatigue, hunger, or novel-domain noise",
+        "Replacing quarterly P&L autopsies with weekly homeostatic deviation sensors and automatic reflexes"
+      ],
+      "deliverables": [
+        "Physiological Noise-Floor & Domain-Validity Gate readout",
+        "Hover-Pause Somatic vs. Expected-Value Matrix",
+        "Targeted 48-hour diligence questions translating somatic red flags into falsifiable checks",
+        "Two weekly homeostatic early-warning sensors with pre-bound corrective actions"
+      ],
+      "triggers": [
+        "calibrate gut feel vs spreadsheet math",
+        "break analysis paralysis on this decision",
+        "somatic marker hover pause audit",
+        "check if this glittering deal is a hidden trap",
+        "design homeostatic early warning org sensors"
+      ],
+      "repo_path": "skills/neuro-somatic-decision-calibration/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-somatic-decision-calibration/templates/somatic-marker-decision-log.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-threat-circuit-breaker",
+      "title": "Threat-Circuit vs. Conscious-Fear Separation Protocol",
+      "category": "High-Stakes Crisis Leadership & Executive Composure",
+      "realm": "00014, 00011",
+      "source_author": "Joseph E. LeDoux, Robert M. Sapolsky, David Eagleman",
+      "source_work": "Anxious, Being Human & The Brain: The Story of You",
+      "source_books": [
+        {
+          "book_id": "23398722",
+          "title": "Anxious: Using the Brain to Understand and Treat Fear and Anxiety",
+          "author": "Joseph E. LeDoux"
+        },
+        {
+          "book_id": "22811858",
+          "title": "Being Human: Life Lessons from the Frontiers of Science",
+          "author": "Robert M. Sapolsky"
+        },
+        {
+          "book_id": "25776132",
+          "title": "The Brain: The Story of You",
+          "author": "David Eagleman"
+        }
+      ],
+      "tagline": "Separate fast non-conscious survival alarms (Low Road) from slower cortical risk reality (High Road) before reacting in business crises.",
+      "what_it_is": "A non-clinical crisis composure and risk-triage protocol separating LeDoux's fast subcortical survival defense reflex from conscious catastrophic narration via a mandatory airlock, Two-Column Stick-vs-Snake reality audit, Eagleman's 30-day time-dilation check, safe graduated exposure ladders for dreaded business tasks, and Sapolsky's 4 turnaround stress buffers.",
+      "when_to_use": "Use when an angry client email, cash crunch, PR flare-up, or sudden departure spikes adrenaline and threatens rash action, or when avoidance dread stalls pricing hikes, tough calls, or public launches.",
+      "smb_problems_solved": [
+        "Stopping angry late-night client replies, panic discounting, or impulsive firings triggered during an acute Low-Road spike",
+        "Distinguishing genuine material business 'Snakes' requiring cold containment from false-alarm 'Sticks'",
+        "Breaking months of founder avoidance on rate hikes, cold outreach, or hard conversations via safe 48h action ladders",
+        "Keeping team judgment intact during multi-week turnarounds via predictable status briefs and stress buffers"
+      ],
+      "deliverables": [
+        "Send-button airlock and Stick-vs-Snake classification",
+        "Two-Column Low-Road Narrative vs. High-Road Verified Facts split",
+        "De-escalated factual communication draft and 30-day blast-radius check",
+        "3-step graduated business action ladder or sustained turnaround buffer plan"
+      ],
+      "triggers": [
+        "separate threat alarm from objective business risk",
+        "calm crisis decision airlock",
+        "stick vs snake crisis check",
+        "overcome avoidance dread on pricing or launch",
+        "low road high road executive reset"
+      ],
+      "repo_path": "skills/neuro-threat-circuit-breaker/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-emotion-granularity-budget",
+      "title": "Constructed Emotion Granularity & Body-Budget Audit",
+      "category": "Leadership Self-Regulation, Communication & Team Energy",
+      "realm": "00054, 00011",
+      "source_author": "Lisa Feldman Barrett, António Damásio, Giulia Enders",
+      "source_work": "How Emotions Are Made, Descartes' Error & Gut",
+      "source_books": [
+        {
+          "book_id": "23719305",
+          "title": "How Emotions Are Made: The Secret Life of the Brain",
+          "author": "Lisa Feldman Barrett"
+        },
+        {
+          "book_id": "103867",
+          "title": "Descartes' Error: Emotion, Reason and the Human Brain",
+          "author": "António Damásio"
+        },
+        {
+          "book_id": "23013953",
+          "title": "Gut: The Inside Story of Our Body's Most Underrated Organ",
+          "author": "Giulia Enders"
+        }
+      ],
+      "tagline": "Audit metabolic Body Budgets before blaming strategy or people, upgrade vague 'stress' into actionable granularity, and stop mind-reading faces.",
+      "what_it_is": "A non-clinical affective-calibration workflow implementing Barrett's Body-Budget (allostasis) ledger to catch Affective Realism before high-stakes calls, an Operational Granularity Dictionary converting blunt labels ('stressed', 'burned out') into exact workplace fixes, and a facial-fingerprint guard replacing mind-reading with direct neutral questions.",
+      "when_to_use": "Use when afternoon irritability or dread clouds judgment, when retrospectives stall on vague 'everyone is stressed/burned out' fog, or when sales/leadership meetings misread quiet or poker-faced stakeholders.",
+      "smb_problems_solved": [
+        "Stopping sleep-deprived, hungry, back-to-back Zoom fatigue from blowing up sound roadmaps or relationships (Affective Realism)",
+        "Turning vague 'burnout' retrospectives into exact targeted repairs (ambiguity dread vs. capacity overload vs. rework depletion)",
+        "Preventing panicked sales discounting or defensive 1:1 escalation triggered by misread Zoom expressions",
+        "Installing calendar transition gaps and AM decision scheduling to protect team allostatic balance"
+      ],
+      "deliverables": [
+        "48-Hour Body-Budget Ledger with Affective Realism Go/Hold verdict",
+        "Granularity Upgrade table mapping blunt labels to exact operational levers",
+        "Mind-reading scrub with neutral direct verification questions"
+      ],
+      "triggers": [
+        "audit body budget before this decision",
+        "upgrade vague stress or burnout into granular fixes",
+        "emotional granularity check for leadership",
+        "stop misreading client or colleague facial expressions",
+        "affective realism check"
+      ],
+      "repo_path": "skills/neuro-emotion-granularity-budget/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-plasticity-skill-rewiring",
+      "title": "Adult Neuroplasticity, STDP Feedback & Connectome Rewiring Protocol",
+      "category": "Change Management, Skill Adoption & Org Networks",
+      "realm": "00055, 00011",
+      "source_author": "Norman Doidge, Moheb Costandi, Sebastian Seung, David Eagleman",
+      "source_work": "The Brain That Changes Itself, Neuroplasticity, Connectome & The Brain: The Story of You",
+      "source_books": [
+        {
+          "book_id": "2246394",
+          "title": "The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science",
+          "author": "Norman Doidge"
+        },
+        {
+          "book_id": "29889529",
+          "title": "Neuroplasticity (The MIT Press Essential Knowledge series)",
+          "author": "Moheb Costandi"
+        },
+        {
+          "book_id": "11346470",
+          "title": "Connectome: How the Brain's Wiring Makes Us Who We Are",
+          "author": "Sebastian Seung"
+        },
+        {
+          "book_id": "25776132",
+          "title": "The Brain: The Story of You",
+          "author": "David Eagleman"
+        }
+      ],
+      "tagline": "Make new CRM, AI, and process habits actually stick in 14 days by locking legacy crutches, tightening feedback lag, and rewiring org links.",
+      "what_it_is": "An operational change-adoption and org-network sprint combining Doidge's Focused-Attention gatekeeper and Constraint-Induced crutch-binding, Costandi's STDP immediate-feedback latency compression, Eagleman's livewiring adaptability, and Seung's Four R's Connectome edits (Reweighting, Reconnection, Rewiring, Regeneration).",
+      "when_to_use": "Use when new software, SOPs, AI tools, or sales workflows stall after kickoff training, when quarterly reviews fail to alter daily execution, or when hidden informal hubs choke real team flow.",
+      "smb_problems_solved": [
+        "Driving real 90%+ CRM, QA, or AI-tool adoption in 14 days instead of watching staff quietly revert to spreadsheets",
+        "Compressing coaching and telemetry lag from 30-90 days down to immediate/same-session behavioral feedback",
+        "Unblocking founder-as-human-router bottlenecks through Connectome Reweighting and Rewiring before adding headcount",
+        "Protecting teams through the clumsy Days 1-5 rewiring trough so deadline stress does not snap habits backward"
+      ],
+      "deliverables": [
+        "Single-target 14-day Constraint-Induced Sprint plan with legacy crutch lock & Days 1-5 buffer",
+        "STDP-inspired immediate/same-session feedback loop architecture",
+        "Org Connectome Four R's network edit table",
+        "Day 5 / Day 14 / Day 30 consolidation and rollback-guard milestones"
+      ],
+      "triggers": [
+        "design a 14-day skill or workflow rewiring sprint",
+        "why did our new CRM or tool rollout stall",
+        "constraint induced training for team habits",
+        "tighten coaching feedback loops with STDP",
+        "map and rewire our org connectome"
+      ],
+      "repo_path": "skills/neuro-plasticity-skill-rewiring/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-plasticity-skill-rewiring/templates/14-day-rewiring-sprint-plan.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-cognitive-load-meetings",
+      "title": "Brain-Compatible Workday, Meeting & Training Designer",
+      "category": "Productivity, Presentations & L&D Design",
+      "realm": "none",
+      "source_author": "John Medina, Indre Viskontas",
+      "source_work": "Brain Rules, Your Best Brain & Brain Myths Exploded",
+      "source_books": [
+        {
+          "book_id": "2251306",
+          "title": "Brain Rules: 12 Principles for Surviving and Thriving at Work, Home, and School (Book & DVD)",
+          "author": "John Medina"
+        },
+        {
+          "book_id": "23626805",
+          "title": "Your Best Brain: The Science of Brain Improvement",
+          "author": "John Medina"
+        },
+        {
+          "book_id": "34368345",
+          "title": "Brain Myths Exploded: Lessons from Neuroscience",
+          "author": "Indre Viskontas"
+        }
+      ],
+      "tagline": "Redesign meetings, decks, onboarding, and schedules around 10-minute hooks, visuals, and deep blocks while stripping out neuro-hype myths.",
+      "what_it_is": "A workplace and curriculum architecture protocol implementing Medina's 10-Minute Attention Hook Rule, Vision-first <=20-word slide standard, anti-multitasking deep blocks, spaced-retrieval onboarding (24h/7d/30d), and sleep/movement protection, paired with Viskontas's rigorous myth-debunker filtering out VARK learning styles, left/right-brain typing, and bogus brain games.",
+      "when_to_use": "Use when meetings drag and teams forget decisions, when slide decks are dense text walls, when multitasking drives avoidable errors, or when evaluating L&D/HR training vendors and productivity apps.",
+      "smb_problems_solved": [
+        "Cutting bloated 60-minute meetings down to high-retention 25-minute visual hook arcs",
+        "Slashing billing, ops, and engineering errors caused by constant Slack/call multitasking",
+        "Replacing forgettable Day-1 firehose onboarding with spaced active-retrieval mastery checks",
+        "Saving thousands in HR/L&D budget wasted on debunked learning-styles and brain-training gimmicks"
+      ],
+      "deliverables": [
+        "10-Minute Hook Arc meeting or presentation blueprint",
+        "24h / 7d / 30d spaced-retrieval onboarding lock-in plan",
+        "Single-threaded deep-work and sleep/movement cadence rules",
+        "Viskontas Neuro-Hype vendor audit verdict"
+      ],
+      "triggers": [
+        "redesign meeting or deck with brain rules",
+        "fix low-retention meetings and text-heavy slides",
+        "stop team multitasking errors",
+        "debunk learning styles or neuro-hype HR vendor",
+        "build spaced retrieval onboarding"
+      ],
+      "repo_path": "skills/neuro-cognitive-load-meetings/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-cognitive-load-meetings/references/neuro-hype-vendor-debunker.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-personality-role-fit",
+      "title": "Big Five (OCEAN) Role-Fit, Neurodiversity & Debiased Hiring Audit",
+      "category": "Hiring, Team Complementarity & Talent Design",
+      "realm": "00010",
+      "source_author": "Mark R. Leary, Cordelia Fine, Oliver Sacks, Indre Viskontas",
+      "source_work": "Why You Are Who You Are, Delusions of Gender, An Anthropologist on Mars & Brain Myths Exploded",
+      "source_books": [
+        {
+          "book_id": "40046527",
+          "title": "Why You Are Who You Are: Investigations Into Human Personality",
+          "author": "Mark R. Leary"
+        },
+        {
+          "book_id": "8031168",
+          "title": "Delusions of Gender: How Our Minds, Society, and Neurosexism Create Difference",
+          "author": "Cordelia Fine"
+        },
+        {
+          "book_id": "64666",
+          "title": "An Anthropologist on Mars",
+          "author": "Oliver Sacks"
+        },
+        {
+          "book_id": "34368345",
+          "title": "Brain Myths Exploded: Lessons from Neuroscience",
+          "author": "Indre Viskontas"
+        }
+      ],
+      "tagline": "Replace MBTI/vibe hiring with Big Five role complementarity, structured work samples, stereotype-threat scrubbing, and neurodivergent workflow fit.",
+      "what_it_is": "An evidence-based talent and team-design protocol replacing unreliable pop-psychology quadrants with Leary's continuous Big Five (OCEAN) trait-by-situation mapping, Sociometer-safe hypo-egoic feedback, Cordelia Fine's stereotype-threat & neurosexism interview sanitizer, Viskontas's psychometric filter, and Oliver Sacks's adaptive neurodivergent strength accommodation.",
+      "when_to_use": "Use when scoping key hires to complement founder blind spots, auditing hiring rubrics for essentialist stereotypes or vibe-check bias, or adapting rigid team workflows to unlock specialized visual/systems thinkers.",
+      "smb_problems_solved": [
+        "Stopping founder-cloning hires by mapping exact complementary Conscientiousness, Openness, and Agreeableness needs",
+        "Eliminating unreliable MBTI/color-wheel screening gates in favor of job-relevant structured work samples",
+        "Scrubbing gendered tropes, priming leaks, and similarity bias out of technical and leadership interviews",
+        "Unlocking high-craft output from neurodivergent and deep-focus specialists via clear low-cost workflow accommodations"
+      ],
+      "deliverables": [
+        "OCEAN Team Complementarity & Continuous Role-Demand Profile",
+        "Realistic 45-90 minute work-sample design and 1-4 behavioral rubric",
+        "Stereotype-Threat & Essentialism job-post/interview scrub",
+        "Adaptive workflow defaults and Sociometer-safe coaching script"
+      ],
+      "triggers": [
+        "scope a hire with big five OCEAN role fit",
+        "replace MBTI or gut-vibe hiring",
+        "remove stereotype threat and bias from interviews",
+        "design team complementarity for founder",
+        "accommodate neurodivergent specialist strengths"
+      ],
+      "repo_path": "skills/neuro-personality-role-fit/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-personality-role-fit/templates/ocean-role-fit-scorecard.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-attention-workspace-ux",
+      "title": "Global Workspace Attention-Ignition & Stakeholder Focus Auditor",
+      "category": "Product UX, Alerts, Dashboards & Agent HITL Design",
+      "realm": "00011",
+      "source_author": "Stanislas Dehaene, Michael S.A. Graziano, Susan Blackmore, David Eagleman",
+      "source_work": "Consciousness and the Brain, Consciousness and the Social Brain, Consciousness: A Very Short Introduction & Incognito",
+      "source_books": [
+        {
+          "book_id": "20656090",
+          "title": "Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts",
+          "author": "Stanislas Dehaene"
+        },
+        {
+          "book_id": "17349805",
+          "title": "Consciousness and the Social Brain",
+          "author": "Michael S.A. Graziano"
+        },
+        {
+          "book_id": "254497",
+          "title": "Consciousness: A Very Short Introduction",
+          "author": "Susan Blackmore"
+        },
+        {
+          "book_id": "9827912",
+          "title": "Incognito: The Secret Lives of the Brain",
+          "author": "David Eagleman"
+        }
+      ],
+      "tagline": "Fix missed warnings, ignored dashboards, and rubber-stamped AI HITL approvals by engineering around 300ms ignition, Attentional Blink, and Change Blindness.",
+      "what_it_is": "A cognitive-ergonomics UX and observability audit applying Dehaene's Global Neuronal Workspace serial bottleneck (~300ms ignition & Attentional Blink), Graziano's Stakeholder Attention Schema mapping, Blackmore's Change Blindness diff beacons, and Eagleman's sub-100ms action-feedback temporal binding rules.",
+      "when_to_use": "Use when users miss prominent on-screen alerts, rubber-stamp AI agent approval modals, ignore crowded dashboards, or accidentally double-submit laggy actions.",
+      "smb_problems_solved": [
+        "Preventing costly AI agent HITL approval mistakes caused by repetitive alert fatigue and Attentional Blink",
+        "Making executive dashboards and pricing/cart mutations unmistakable by defeating Change Blindness",
+        "Eliminating duplicate bookings and frustrated double-clicks with sub-100ms agency acknowledgement and idempotency",
+        "Aligning product UI hierarchy with where busy users actually look instead of spec fantasies"
+      ],
+      "deliverables": [
+        "Stakeholder Attention Schema Map (actual serial load vs. spec assumptions)",
+        "Serial Bottleneck, Attentional Blink, Change Blindness & Latency findings table",
+        "3-Tier Alert & HITL Approval Architecture (Suppress / Silent Reversible Log / High-Contrast Diff Gate)"
+      ],
+      "triggers": [
+        "audit UX for attentional blink and change blindness",
+        "stop users rubber-stamping AI HITL approvals",
+        "fix ignored alerts and crowded dashboards",
+        "stakeholder attention schema map",
+        "global workspace UX ignition audit"
+      ],
+      "repo_path": "skills/neuro-attention-workspace-ux/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-self-model-perspective",
+      "title": "Ego-Tunnel Frame Audit & Predictive Model Updating Protocol",
+      "category": "Founder Strategy, Conflict De-Escalation & Mental-Model Hygiene",
+      "realm": "00011",
+      "source_author": "Thomas Metzinger, David Eagleman, Bruce M. Hood, Anil Ananthaswamy, Paul Singh, Susan Blackmore",
+      "source_work": "The Ego Tunnel, The Brain: The Story of You, The Self Illusion, The Man Who Wasn't There, The Great Illusion & Consciousness: A Very Short Introduction",
+      "source_books": [
+        {
+          "book_id": "5895503",
+          "title": "The Ego Tunnel: The Science of the Mind and the Myth of the Self",
+          "author": "Thomas Metzinger"
+        },
+        {
+          "book_id": "25776132",
+          "title": "The Brain: The Story of You",
+          "author": "David Eagleman"
+        },
+        {
+          "book_id": "18050103",
+          "title": "The Self Illusion: How the Social Brain Creates Identity",
+          "author": "Bruce M. Hood"
+        },
+        {
+          "book_id": "23398718",
+          "title": "The Man Who Wasn't There: Investigations into the Strange New Science of the Self",
+          "author": "Anil Ananthaswamy"
+        },
+        {
+          "book_id": "29434577",
+          "title": "The Great Illusion: The Myth of Free Will, Consciousness, and the Self",
+          "author": "Paul Singh"
+        },
+        {
+          "book_id": "254497",
+          "title": "Consciousness: A Very Short Introduction",
+          "author": "Susan Blackmore"
+        }
+      ],
+      "tagline": "Break co-founder and market deadlocks by turning 'transparent' certainty opaque ('Name the Glass') and running shared prediction-error tests.",
+      "what_it_is": "A strategic de-escalation and epistemic-humility protocol grounded in Metzinger's Phenomenal Self-Model transparency-to-opacity shift, Eagleman's top-down predictive perception updated via direct sensory prediction error, and identity-vs-hypothesis separation drawing on Hood, Ananthaswamy, Singh, and Blackmore.",
+      "when_to_use": "Use when co-founders, leaders, or clients hold 100%-certain incompatible views of the same facts, when sunk-cost ego blocks a needed pivot, or when abstract slide debates fail to change entrenched market assumptions.",
+      "smb_problems_solved": [
+        "Resolving bitter co-founder pricing vs. product deadlocks within 72 hours via shared live sensory evidence",
+        "Allowing founders to sunset failing legacy products gracefully by separating personal identity from Hypothesis v1",
+        "Exposing blind market certainty before committing engineering quarters to unvalidated assumptions",
+        "Replacing endless Slack opinion wars with pre-committed prediction-error observation rules"
+      ],
+      "deliverables": [
+        "'Name the Glass' reframe converting transparent certainties into explicit testable Models",
+        "Competing Predictive Priors contrast table isolating the exact divergence fork",
+        "48-72h shared sensory prediction-error experiment with pre-committed update thresholds"
+      ],
+      "triggers": [
+        "name the glass ego tunnel audit",
+        "break co-founder or stakeholder certainty deadlock",
+        "expose transparent naive realism assumptions",
+        "design sensory prediction error test to update mental models",
+        "separate founder ego from product hypothesis"
+      ],
+      "repo_path": "skills/neuro-self-model-perspective/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-feedback-loop-diagnostics",
+      "title": "Clinical Modularity, Missing-Feedback & Whole-System Diagnostics",
+      "category": "Operations Diagnostics, Customer Discovery & Stuck-Team Recovery",
+      "realm": "00010",
+      "source_author": "V.S. Ramachandran, Oliver Sacks, Sam Kean, Anil Ananthaswamy",
+      "source_work": "Phantoms in the Brain, The Man Who Mistook His Wife for a Hat, An Anthropologist on Mars, The Tale of the Dueling Neurosurgeons & The Man Who Wasn't There",
+      "source_books": [
+        {
+          "book_id": "31555",
+          "title": "Phantoms in the Brain: Probing the Mysteries of the Human Mind",
+          "author": "V.S. Ramachandran"
+        },
+        {
+          "book_id": "63697",
+          "title": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+          "author": "Oliver Sacks"
+        },
+        {
+          "book_id": "64666",
+          "title": "An Anthropologist on Mars",
+          "author": "Oliver Sacks"
+        },
+        {
+          "book_id": "18774002",
+          "title": "The Tale of the Dueling Neurosurgeons: The History of the Human Brain as Revealed by True Stories of Trauma, Madness, and Recovery",
+          "author": "Sam Kean"
+        },
+        {
+          "book_id": "23398718",
+          "title": "The Man Who Wasn't There: Investigations into the Strange New Science of the Self",
+          "author": "Anil Ananthaswamy"
+        }
+      ],
+      "tagline": "Unblock 'learned paralysis' by restoring visible feedback loops, strip hollow Wernicke-style pitches, and route fixes through preserved strengths.",
+      "what_it_is": "An operational diagnostic suite applying Ramachandran's Mirror Box loop-break, anosognosia, and Capgras warmth-wire checks, Sacks's fluency-vs-prosody audit and whole-system phenomenological interview, and Kean/Ananthaswamy's modular failure-isolation discipline.",
+      "when_to_use": "Use when pushing harder only tightens team paralysis, when polished consultant or status pitches sound smooth yet empty, when glaring deficits are being denied, or before redesigning a struggling role or customer journey.",
+      "smb_problems_solved": [
+        "Breaking engineering or ops burnout/paralysis by wiring direct visible customer-impact feedback into daily work",
+        "Catching expensive consultant or vendor pitches built on dazzling hollow jargon while rescuing blunt frontline truth",
+        "Exposing executive anosognosia (denied funnel/churn breaks) and separating fatigue-numbness from true account collapse",
+        "Turning around struggling roles by isolating one specific broken workflow module and routing through 3 preserved strengths"
+      ],
+      "deliverables": [
+        "Mirror-Box Missing-Feedback audit & visible output-loop restoration plan",
+        "Fluency-vs-Substance, Prosody, Anosognosia & Warmth-Wire diagnostic table",
+        "Sacks Whole-System Map pairing exact isolated module impairment with 3 preserved strengths"
+      ],
+      "triggers": [
+        "mirror box missing feedback loop audit",
+        "audit slick pitch for fluency vs substance",
+        "team stuck in learned paralysis pushing harder",
+        "sacks whole system diagnostic interview",
+        "check anosognosia or warmth wire disconnect"
+      ],
+      "repo_path": "skills/neuro-feedback-loop-diagnostics/SKILL.md",
+      "supporting_files": [
+        "skills/neuro-feedback-loop-diagnostics/references/clinical-modularity-diagnostic-guide.md"
+      ],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-aesthetics-provenance-value",
+      "title": "Perceptual Aesthetics (Peak Shift) & Provenance Pricing Amplifier",
+      "category": "Brand Positioning, Product Design & Pricing Power",
+      "realm": "00010",
+      "source_author": "V.S. Ramachandran, Paul Bloom",
+      "source_work": "The Tell-Tale Brain & How Pleasure Works",
+      "source_books": [
+        {
+          "book_id": "8574712",
+          "title": "The Tell-Tale Brain: A Neuroscientist's Quest for What Makes Us Human",
+          "author": "V.S. Ramachandran"
+        },
+        {
+          "book_id": "8163148",
+          "title": "How Pleasure Works: The New Science of Why We Like What We Like",
+          "author": "Paul Bloom"
+        }
+      ],
+      "tagline": "Escape commodity price wars with Ramachandran's Peak Shift & Isolation design laws paired with truthful craft-provenance framing.",
+      "what_it_is": "A visual differentiation and ethical pricing-power protocol combining Ramachandran's perceptual aesthetics (Peak Shift amplification away from category averages, Isolation clutter cuts, Grouping, Contrast, Bouba/Kiki cross-modal congruence) with Bloom's psychological essentialism applied strictly to surfacing verifiable origin story and workshop craft provenance.",
+      "when_to_use": "Use when a strong SMB product, landing page, thumbnail, demo, or service offer blends into generic competitors or gets forced into lowest-bid commodity price comparisons.",
+      "smb_problems_solved": [
+        "Lifting service, trades, or SaaS pricing power out of commodity bidding wars via verifiable craft provenance",
+        "Making landing pages, thumbnails, and product UI pop in <500ms via Peak Shift contrast and 50% Isolation cuts",
+        "Fixing jarring visual-vs-copy sensory mismatches (Bouba/Kiki clash) that silently erode buyer trust",
+        "Replacing sterile corporate boilerplate with authentic origin history, inspection rigor, and named maker ownership"
+      ],
+      "deliverables": [
+        "Peak-Shift Vector (`Differentiator - Category Average`) amplification plan",
+        "Isolation, Grouping & Bouba/Kiki Cross-Modal Congruence audit",
+        "100% Verifiable Craft Provenance Stack (origin, workshop proof, named maker)",
+        "Before/After copy upgrade and 5-second blink test pass criterion"
+      ],
+      "triggers": [
+        "apply peak shift and isolation to brand or UI",
+        "escape commodity price wars with craft provenance",
+        "fix bouba kiki visual and copy clash",
+        "ramachandran aesthetics audit for landing page or thumbnail",
+        "psychological essentialism pricing power framing"
+      ],
+      "repo_path": "skills/neuro-aesthetics-provenance-value/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    },
+    {
+      "slug": "neuro-gut-vagal-operator-energy",
+      "title": "Gut-Brain Axis, Vagal Pacing & Operator Energy Resilience Protocol",
+      "category": "Founder Performance, Operational Cadence & Stress Biology",
+      "realm": "00054",
+      "source_author": "Giulia Enders, Robert M. Sapolsky, John Medina",
+      "source_work": "Gut, Being Human, Brain Rules & Your Best Brain",
+      "source_books": [
+        {
+          "book_id": "23013953",
+          "title": "Gut: The Inside Story of Our Body's Most Underrated Organ",
+          "author": "Giulia Enders"
+        },
+        {
+          "book_id": "22811858",
+          "title": "Being Human: Life Lessons from the Frontiers of Science",
+          "author": "Robert M. Sapolsky"
+        },
+        {
+          "book_id": "2251306",
+          "title": "Brain Rules: 12 Principles for Surviving and Thriving at Work, Home, and School (Book & DVD)",
+          "author": "John Medina"
+        },
+        {
+          "book_id": "23626805",
+          "title": "Your Best Brain: The Science of Brain Improvement",
+          "author": "John Medina"
+        }
+      ],
+      "tagline": "Translate enteric-vagal neuroanatomy, Housekeeper Wave meal spacing, sleep, and movement into non-medical founder travel and sprint energy rhythms.",
+      "what_it_is": "A strictly non-medical operational energy and schedule-cadence protocol applying established enteric-vagal neuroanatomy (~100M+ enteric neurons, ~80-90% upward afferent traffic, sympathetic stress-digestion clamp, Migrating Motor Complex meal spacing) alongside protected sleep and aerobic movement hygiene for high-output workdays, flights, conferences, and offsites.",
+      "when_to_use": "Use when founder crunches, multi-day conferences, heavy flight weeks, or team offsites trigger chronic afternoon brain fog, stress-eating crashes, or Day-3 stamina collapse.",
+      "smb_problems_solved": [
+        "Eliminating predictable 2-3 PM leadership clarity crashes during multi-day planning offsites and trade shows",
+        "Breaking the stress-eating / sympathetic clamp loop during high-intensity product launches",
+        "Designing sustainable flight and conference travel cadences that keep closing energy sharp through Day 4",
+        "Replacing pseudoscientific nootropic or microbiome cure-all hype with verified autonomic, meal-spacing, walk, and sleep basics"
+      ],
+      "deliverables": [
+        "5-Point Enteric-Vagal Energy-Leak Audit",
+        "Upgraded Daily / Travel / Offsite rhythm (peak decision windows, screen-free meal pacing, movement resets)",
+        "7-Day observable afternoon clarity and composure tracker"
+      ],
+      "triggers": [
+        "founder gut-brain travel and sprint energy protocol",
+        "fix afternoon brain fog and conference stamina",
+        "enteric vagal cadence for high-output workdays",
+        "design brain-friendly offsite schedule and breaks",
+        "housekeeper wave meal spacing and stress reset"
+      ],
+      "repo_path": "skills/neuro-gut-vagal-operator-energy/SKILL.md",
+      "supporting_files": [],
+      "repo_name": "h3ro-dev/book-skills-neuro-cognition",
+      "repo_url": "https://github.com/h3ro-dev/book-skills-neuro-cognition"
+    }
+  ]
+}
